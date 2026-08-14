@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Surat Tugas BKI Pontianak",
+  "description": "Sistem Surat Tugas & Dasbor Penyuratan — BKI Pontianak",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
